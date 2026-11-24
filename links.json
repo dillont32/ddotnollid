@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-11-16T23:45:23Z",
+  "updated": "2026-11-24T02:15:05Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -723,6 +723,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "fwDeUFzGpJA",
+      "title": "Seen | Sometimes God Sends Hope Through Another Person's Hands music video",
+      "published": "2026-11-23",
+      "kind": "short"
+    },
+    {
+      "id": "pwqCymRFSgc",
+      "title": "Would You Do? (Official Lyric Video) | Ddot Nollid",
+      "published": "2026-11-22",
+      "kind": "video"
+    },
+    {
+      "id": "QCgDcQBNMBU",
+      "title": "Everybody You Passed Today Was Fighting Something",
+      "published": "2026-11-21",
+      "kind": "short"
+    },
+    {
+      "id": "Pw2UOWtMvVg",
+      "title": "The Two Bridge Loop with Beaux | Mount Teneriffe",
+      "published": "2026-11-20",
+      "kind": "short"
+    },
+    {
+      "id": "4j4Ca9j9M88",
+      "title": "Training for Mount Si with Beaux | Snoqualmie Valley Trail",
+      "published": "2026-11-19",
+      "kind": "short"
+    },
+    {
+      "id": "Ij6RLgQ7WEA",
+      "title": "I Used to Avoid Hikes Like This | Mount Teneriffe with Beaux",
+      "published": "2026-11-18",
+      "kind": "short"
+    },
     {
       "id": "nRw9kBXIwLI",
       "title": "My Dog Met Bigfoot on the Trail | All My Might (Remix)",
