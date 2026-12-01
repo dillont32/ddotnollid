@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-11-24T02:15:05Z",
+  "updated": "2026-12-01T05:50:25Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -723,6 +723,48 @@
     }
   ],
   "videos": [
+    {
+      "id": "kveT2HJw3HY",
+      "title": "My Cane Corso Has Been on Bird Duty All Year",
+      "published": "2026-12-01",
+      "kind": "short"
+    },
+    {
+      "id": "V2fQP8vUfzk",
+      "title": "Rank My Cane Corso: Which Photo Wins? (Comment a Number)",
+      "published": "2026-11-30",
+      "kind": "short"
+    },
+    {
+      "id": "rjxGXs33j5U",
+      "title": "My Cane Corso Reviews the Pacific Northwest (Honest Ratings)",
+      "published": "2026-11-29",
+      "kind": "short"
+    },
+    {
+      "id": "yLGxQelzELA",
+      "title": "Our Black Friday Plan Costs Zero Dollars",
+      "published": "2026-11-28",
+      "kind": "short"
+    },
+    {
+      "id": "v8Krt-yZ_N0",
+      "title": "My Thankful List This Thanksgiving",
+      "published": "2026-11-27",
+      "kind": "short"
+    },
+    {
+      "id": "8EsHAr3c_Og",
+      "title": "The First Six Minutes Always Stink",
+      "published": "2026-11-25",
+      "kind": "short"
+    },
+    {
+      "id": "3iiAd0iojIA",
+      "title": "The Zero-Dollar Fun Budget",
+      "published": "2026-11-24",
+      "kind": "short"
+    },
     {
       "id": "fwDeUFzGpJA",
       "title": "Seen | Sometimes God Sends Hope Through Another Person's Hands music video",
