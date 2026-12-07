@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-01T05:50:25Z",
+  "updated": "2026-12-07T13:30:28Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -12,6 +12,20 @@
     "ytmusic": "https://music.youtube.com/@DdotNollid"
   },
   "tracks": [
+    {
+      "title": "The Devil I Know",
+      "release": "The Devil I Know",
+      "type": "single",
+      "date": "2026-12-04",
+      "art": "covers/the-devil-i-know.jpg",
+      "songlink": null,
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/b9/d6/c5b9d6e1-351f-87ef-466c-78979f607d4b/mzaf_2787005262749044577.plus.aac.p.m4a",
+      "links": {
+        "apple": "https://music.apple.com/us/album/the-devil-i-know/6839954001?i=6839954002",
+        "deezer": "https://www.deezer.com/track/4442975181"
+      },
+      "youtube": "X7Gj-0IjCGg"
+    },
     {
       "title": "All My Might (Remix)",
       "release": "All My Might (Remix)",
@@ -723,6 +737,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "MXULy_i6OqU",
+      "title": "The Neighbors Out Here Check the Trash Cans (Meet the Neighbors #2)",
+      "published": "2026-12-07",
+      "kind": "short"
+    },
+    {
+      "id": "-dypnDx46kY",
+      "title": "When your dog thinks he's a professional model 😂 #funnydogs #canecorso #doglife",
+      "published": "2026-12-06",
+      "kind": "short"
+    },
+    {
+      "id": "XznWTildX7Y",
+      "title": "What would you do if fear didn't get a vote? 🐕💭 #motivation #canecorso #mindset",
+      "published": "2026-12-05",
+      "kind": "short"
+    },
+    {
+      "id": "goKuP-dEKRw",
+      "title": "When the dog understands more than you do. 🐕❤️ #dogwisdom #funny #deep",
+      "published": "2026-12-04",
+      "kind": "short"
+    },
+    {
+      "id": "4V9jJVqgeuM",
+      "title": "My Cane Corso Takes His Job More Seriously Than Teenage Me Did",
+      "published": "2026-12-03",
+      "kind": "short"
+    },
+    {
+      "id": "M8GxvdklBlE",
+      "title": "The Neighbors Out Here Don't Knock (My Cane Corso Has Met Them All)",
+      "published": "2026-12-02",
+      "kind": "short"
+    },
     {
       "id": "kveT2HJw3HY",
       "title": "My Cane Corso Has Been on Bird Duty All Year",
