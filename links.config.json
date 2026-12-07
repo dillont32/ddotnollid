@@ -15,5 +15,12 @@
     "tidal": "https://tidal.com/artist/76805998",
     "pandora": "https://www.pandora.com/artist/ddot-nollid/ARqcwKqrdZVgfrg"
   },
-  "track_links": {}
+  "track_links": {},
+  "releases": [
+    {
+      "title": "The Devil I Know",
+      "date": "2026-12-04"
+    }
+  ],
+  "_releases_help": "Add each new DistroKid release here the day it's submitted: title spelled exactly as in DistroKid, release date (YYYY-MM-DD, Pacific), and the HyperFollow link if there is one. On release day the song goes on the site even before the stores list it; 2 days later, if no store has it, an alert issue opens."
 }

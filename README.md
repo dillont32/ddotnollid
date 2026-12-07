@@ -2,7 +2,7 @@
 
 This folder is the full Ddot Nollid website plus a small program (the **link finder**) that keeps its streaming links up to date.
 
-Every Monday the link finder:
+Every 3 hours the link finder (it only republishes the site when something changed):
 
 1. Finds every Ddot Nollid song on Deezer and Apple Music (plus Spotify, if you add keys).
 2. Looks up each song on Songlink to get its page on Spotify, Apple Music, YouTube Music, Amazon Music, Deezer, Tidal, Pandora, YouTube and more.
@@ -32,7 +32,7 @@ It checks a song again each week until it has links on at least 6 platforms, bec
 3. It takes 2–5 minutes. When it finishes, open the run to see a table of every song and which platforms it was found on.
 4. The site is live at `https://dillont32.github.io/ddotnollid/`.
 
-From then on it runs every Monday morning by itself. You can also click **Run workflow** right after a new release.
+From then on it runs every 3 hours by itself (first run after midnight Pacific is about 1:17am). You can also click **Run workflow** any time.
 
 ## Adding links it can't find on its own
 
@@ -85,3 +85,23 @@ You need Python 3.9 or newer; nothing else needs installing.
 python scripts/find_links.py --dry-run     # show results without saving
 python scripts/find_links.py               # save links.json
 ```
+
+## New releases: the watch list (Dec 7, 2026)
+
+The Devil I Know came out Fri Dec 4 but didn't reach the site until Mon Dec 7, because the finder only ran on Mondays
+(and GitHub ran those runs 11-15 hours late). Now it runs every 3 hours, and new releases go on a watch list:
+
+1. **The day a song is submitted to DistroKid**, add it to `releases` in `links.config.json`:
+   ```json
+   "releases": [
+     { "title": "Song Title Exactly As In DistroKid", "date": "2026-12-18",
+       "hyperfollow": "https://distrokid.com/hyperfollow/ddotnollid/...", "cover": "covers/song-title.jpg" }
+   ]
+   ```
+   `hyperfollow` and `cover` are optional.
+2. **On release day** (Pacific), the song goes on the site even if no store has listed it yet, linked to HyperFollow.
+   When Apple Music or Deezer list it, the real links replace the placeholder.
+3. **Two days after release day**, if no store has it, the run opens one GitHub issue, "Release missing from
+   ddotnollid.com" (GitHub emails TD). It closes itself once the song is found.
+4. **Anyone can check** with `python3 tools/site_check.py` (no keys): last good refresh, every released song on the
+   live site, open alerts. Jerome runs it; see the Jerome section in dillont32/ddot-video (CLAUDE.md, rules.md).

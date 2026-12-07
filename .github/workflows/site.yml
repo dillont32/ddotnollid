@@ -1,8 +1,10 @@
 name: Refresh links and publish site
 
+# Dec 7, 2026: was Mondays only, so a Friday release (The Devil I Know, Dec 4) sat off the site for days.
+# Now every 3 hours (first run after midnight Pacific is ~1:17am PST), and only republishes when something changed.
 on:
   schedule:
-    - cron: "17 15 * * 1"   # Mondays around 8:17am Pacific
+    - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
       refresh_all:
@@ -17,6 +19,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 
 concurrency:
   group: site
@@ -25,6 +28,8 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.save.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,9 +43,11 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python find_links.py ${{ inputs.refresh_all && '--refresh-all' || '' }}
       - name: Save links and covers
+        id: save
         run: |
           if [ -z "$(git status --porcelain -- links.json covers 2>/dev/null)" ]; then
             echo "No changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "ddot-link-finder"
@@ -49,10 +56,29 @@ jobs:
           if [ -d covers ]; then git add covers; fi
           git commit -m "Update streaming links and covers"
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Release watch alert
+        # A release in links.config.json "releases" that is still in no store 2 days after release day
+        # opens one issue (GitHub emails and notifies TD). It closes itself once the song is found.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f release-watch.json ] || exit 0
+          title="Release missing from ddotnollid.com"
+          open=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          missing=$(jq -r '.missing[] | "- **\(.title)** (released \(.date)): not found on Apple Music or Deezer yet"' release-watch.json)
+          if [ -n "$missing" ]; then
+            body=$(printf '%s\n\n%s\n\n%s' "These releases are still in no store two days after release day, so the site only shows a HyperFollow placeholder:" "$missing" "Check the release in DistroKid (was it delivered? any store rejections?) and that the title in links.config.json matches DistroKid exactly. This issue closes itself once the song is found. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}")
+            [ -n "$open" ] || gh issue create --title "$title" --body "$body"   # one issue, no repeat pings
+            echo "::warning::$title"
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "All watched releases are live on the site now."
+          fi
 
   deploy:
     needs: refresh
-    if: always() && needs.refresh.result != 'failure'
+    # Publish on code pushes, manual runs, and scheduled runs that changed something.
+    if: always() && needs.refresh.result != 'failure' && (github.event_name != 'schedule' || needs.refresh.outputs.changed == 'true')
     runs-on: ubuntu-latest
     environment:
       name: github-pages

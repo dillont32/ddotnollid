@@ -16,7 +16,7 @@ Sources (no accounts needed unless noted):
                               on 2026-07-31). Adds YouTube Music, Amazon, Tidal, Pandora links.
 
 Usage:
-  python find_links.py                 # normal weekly run
+  python find_links.py                 # normal run (every 3 hours on GitHub)
   python find_links.py --refresh-all   # re-check every song on every platform
   python find_links.py --dry-run       # print results, don't write links.json
 
@@ -34,13 +34,20 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
+try:
+    from zoneinfo import ZoneInfo
+    PACIFIC = ZoneInfo("America/Los_Angeles")
+except Exception:  # very old Python: close enough
+    PACIFIC = timezone(timedelta(hours=-8))
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Works whether this file sits next to links.config.json or in a scripts/ folder.
 ROOT = HERE if os.path.exists(os.path.join(HERE, "links.config.json")) else os.path.dirname(HERE)
 CONFIG_PATH = os.path.join(ROOT, "links.config.json")
 OUT_PATH = os.path.join(ROOT, "links.json")
+WATCH_PATH = os.path.join(ROOT, "release-watch.json")
+MISSING_AFTER_DAYS = 2  # a release still in no store this long after release day raises an alert
 UA = "DdotNollidLinkFinder/1.0"
 
 # Songlink platform key -> the website's platform id
@@ -374,6 +381,48 @@ def songlink(url, cfg):
     return data.get("pageUrl"), {k: v for k, v in links.items() if v}
 
 
+# ---------------------------------------------------------------- release watch
+
+def release_watch(cfg, tracks, from_store):
+    """Releases listed under "releases" in links.config.json (title, date, optional hyperfollow, cover).
+
+    On release day (Pacific) a song the stores haven't listed yet still goes on the site, linked to its
+    HyperFollow page, so a new release never waits for Apple or Deezer to index it. Two days after
+    release day, a song still in no store is marked "missing" and the workflow opens an alert issue.
+    """
+    today = datetime.now(PACIFIC).date()
+    have = {norm(t["title"]) for t in tracks}
+    status = []
+    for r in cfg.get("releases") or []:
+        title, when = r.get("title"), r.get("date")
+        if not title or not when:
+            continue
+        try:
+            day = date.fromisoformat(when)
+        except ValueError:
+            log(f"Release watch: bad date {when!r} for {title}; use YYYY-MM-DD")
+            continue
+        k = norm(title)
+        track = next((t for t in tracks if norm(t["title"]) == k), None)
+        platforms = sorted((track or {}).get("links") or {})
+        if k in from_store:
+            state = "live"
+        elif day > today:
+            state = "upcoming"
+        else:
+            state = "missing" if (today - day).days >= MISSING_AFTER_DAYS else "waiting"
+            if k not in have:  # on the site now, linked to HyperFollow until the stores catch up
+                tracks.append({
+                    "title": title, "release": r.get("release") or title, "type": r.get("type", "single"),
+                    "date": when, "art": r.get("cover"), "songlink": r.get("hyperfollow"),
+                    "preview": None, "links": {}, "pending": True,
+                })
+        status.append({"title": title, "date": when, "status": state, "platforms": platforms})
+        log(f"Release watch: {title} ({when}) -> {state}" + (f" on {', '.join(platforms)}" if platforms else ""))
+    tracks.sort(key=lambda t: (t.get("date") or "", t["title"]), reverse=True)
+    return status
+
+
 # ---------------------------------------------------------------- main
 
 def main():
@@ -411,8 +460,9 @@ def main():
                 found[key][field] = found[key].get(field) or t.get(field)
 
     # Keep songs from earlier runs even if a store temporarily hides them.
+    # Release-day placeholders (see release_watch) are rebuilt from the config each run, not kept.
     for key, old in cache.items():
-        if key not in found:
+        if key not in found and not old.get("pending"):
             found[key] = dict(old, seeds=[], direct={})
 
     min_platforms = int(cfg.get("min_platforms", 6))
@@ -449,6 +499,8 @@ def main():
             "links": dict(sorted(links.items())),
         })
     tracks.sort(key=lambda t: (t.get("date") or "", t["title"]), reverse=True)
+    from_store = {norm(t["title"]) for t in tracks if t.get("links")}
+    watch = release_watch(cfg, tracks, from_store)
 
     # Save each release's cover into covers/ so the site serves its own artwork
     # instead of depending on Deezer's or Apple's image servers.
@@ -499,6 +551,7 @@ def main():
         "tracks": tracks,
         "videos": videos,
         "youtube_topic_channel": topic,
+        "release_watch": watch,
     }
 
     # Report
@@ -513,6 +566,10 @@ def main():
     for t in tracks:
         lines.append(f"| {t['title']} | " + " | ".join("✓" if p in t["links"] else "·" for p in CORE_PLATFORMS) + " |")
     lines += ["", "Artist pages: " + (", ".join(sorted(artist_links)) or "none")]
+    if watch:
+        lines += ["", "### Release watch", "", "| Release | Date | Status | On |", "|---|---|---|---|"]
+        lines += [f"| {w['title']} | {w['date']} | {w['status']} | {', '.join(w['platforms']) or '-'} |"
+                  for w in watch]
     report = "\n".join(lines)
     print(report)
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
@@ -526,6 +583,11 @@ def main():
 
     unchanged = {k: v for k, v in previous.items() if k != "updated"} == \
                 {k: v for k, v in out.items() if k != "updated"}
+    if not dry_run:  # the workflow reads this to open or close the alert issue; it is not committed
+        with open(WATCH_PATH, "w", encoding="utf-8") as f:
+            json.dump({"missing": [w for w in watch if w["status"] == "missing"], "releases": watch},
+                      f, indent=2, ensure_ascii=False)
+            f.write("\n")
     if dry_run:
         print(json.dumps(out, indent=2, ensure_ascii=False))
     elif unchanged:
