@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-07T13:30:28Z",
+  "updated": "2026-12-07T13:36:37Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -930,5 +930,16 @@
       "kind": "short"
     }
   ],
-  "youtube_topic_channel": "UCu9RzNzuj5bBPhXWMAOohVQ"
+  "youtube_topic_channel": "UCu9RzNzuj5bBPhXWMAOohVQ",
+  "release_watch": [
+    {
+      "title": "The Devil I Know",
+      "date": "2026-12-04",
+      "status": "live",
+      "platforms": [
+        "apple",
+        "deezer"
+      ]
+    }
+  ]
 }
