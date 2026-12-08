@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-07T13:36:37Z",
+  "updated": "2026-12-08T18:45:13Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "Vbi9gcgfZhQ",
+      "title": "I Didn't Start a New Habit. I Stacked One on My Dog Walk.",
+      "published": "2026-12-08",
+      "kind": "short"
+    },
     {
       "id": "MXULy_i6OqU",
       "title": "The Neighbors Out Here Check the Trash Cans (Meet the Neighbors #2)",
