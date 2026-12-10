@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-08T18:45:13Z",
+  "updated": "2026-12-10T14:35:26Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "WEg7omNUwjs",
+      "title": "I'm Just an Average Joe Chasing a Dream. Here's Why I'm Here.",
+      "published": "2026-12-10",
+      "kind": "short"
+    },
     {
       "id": "Vbi9gcgfZhQ",
       "title": "I Didn't Start a New Habit. I Stacked One on My Dog Walk.",
