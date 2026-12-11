@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-10T14:35:26Z",
+  "updated": "2026-12-11T07:40:19Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "Fm0kg3ql3u0",
+      "title": "THIS IS A PUBLIC SERVICE ANNOUNCEMENT",
+      "published": "2026-12-11",
+      "kind": "short"
+    },
     {
       "id": "WEg7omNUwjs",
       "title": "I'm Just an Average Joe Chasing a Dream. Here's Why I'm Here.",
