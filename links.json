@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-11T07:40:19Z",
+  "updated": "2026-12-12T02:36:02Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "xYiSitgTi10",
+      "title": "How's That for a Screensaver? (My Cane Corso Says Rate It Out of 10)",
+      "published": "2026-12-12",
+      "kind": "short"
+    },
     {
       "id": "Fm0kg3ql3u0",
       "title": "THIS IS A PUBLIC SERVICE ANNOUNCEMENT",
