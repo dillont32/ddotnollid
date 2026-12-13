@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-12T02:36:02Z",
+  "updated": "2026-12-13T09:10:24Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -738,8 +738,20 @@
   ],
   "videos": [
     {
+      "id": "YWsK1hEHj_s",
+      "title": "1.35 Miles In, I Said 'Maybe We'll Push for Two.' My Cane Corso Heard Me.",
+      "published": "2026-12-13",
+      "kind": "short"
+    },
+    {
       "id": "xYiSitgTi10",
       "title": "How's That for a Screensaver? (My Cane Corso Says Rate It Out of 10)",
+      "published": "2026-12-12",
+      "kind": "short"
+    },
+    {
+      "id": "VzqOgOAElWs",
+      "title": "Happy Holidays to everyone I know and to those of you I will have the privilege meet.#Ddotnollid",
       "published": "2026-12-12",
       "kind": "short"
     },
