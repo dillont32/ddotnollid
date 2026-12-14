@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-13T09:10:24Z",
+  "updated": "2026-12-14T19:36:40Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "JlZOoaTpZZY",
+      "title": "I Stacked One Push-Up on My Morning Coffee. My Dog Made It a Game.",
+      "published": "2026-12-14",
+      "kind": "short"
+    },
     {
       "id": "YWsK1hEHj_s",
       "title": "1.35 Miles In, I Said 'Maybe We'll Push for Two.' My Cane Corso Heard Me.",
