@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-15T15:29:48Z",
+  "updated": "2026-12-16T08:41:42Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "nLUdQmGc8aw",
+      "title": "We Turned Back in the Dark. Six Days Later, We Went Back for the Top.",
+      "published": "2026-12-16",
+      "kind": "short"
+    },
     {
       "id": "YypLY_fhyYw",
       "title": "My Cane Corso Has Never Once Said 'I'll Start Monday'",
