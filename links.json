@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-16T08:41:42Z",
+  "updated": "2026-12-17T10:03:25Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "3v8WmKSiv0Q",
+      "title": "The River Took My Cane Corso's Beach Overnight. So He Found a Puddle.",
+      "published": "2026-12-17",
+      "kind": "short"
+    },
     {
       "id": "nLUdQmGc8aw",
       "title": "We Turned Back in the Dark. Six Days Later, We Went Back for the Top.",
