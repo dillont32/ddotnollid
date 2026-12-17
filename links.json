@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-17T10:03:25Z",
+  "updated": "2026-12-17T22:14:26Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -14,10 +14,10 @@
   "tracks": [
     {
       "title": "The Devil I Know",
-      "release": "The Devil I Know",
+      "release": "The Devil I Know - Single",
       "type": "single",
       "date": "2026-12-04",
-      "art": "covers/the-devil-i-know.jpg",
+      "art": "covers/the-devil-i-know-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/b9/d6/c5b9d6e1-351f-87ef-466c-78979f607d4b/mzaf_2787005262749044577.plus.aac.p.m4a",
       "links": {
@@ -28,10 +28,10 @@
     },
     {
       "title": "All My Might (Remix)",
-      "release": "All My Might (Remix)",
+      "release": "All My Might (Remix) - Single",
       "type": "single",
       "date": "2026-11-07",
-      "art": "covers/all-my-might-remix.jpg",
+      "art": "covers/all-my-might-remix-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/b5/06/bcb506be-b70a-25a9-7699-49519a890428/mzaf_14102478062877073165.plus.aac.p.m4a",
       "links": {
@@ -42,10 +42,10 @@
     },
     {
       "title": "All My Might",
-      "release": "All My Might",
+      "release": "All My Might - Single",
       "type": "single",
       "date": "2026-11-01",
-      "art": "covers/all-my-might.jpg",
+      "art": "covers/all-my-might-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/e6/ad/f3e6ad70-4287-6788-adf6-602568df8979/mzaf_11209461862350976695.plus.aac.p.m4a",
       "links": {
@@ -95,10 +95,10 @@
     },
     {
       "title": "One In A Billion (feat. Tony Hernandez)",
-      "release": "One In A Billion (feat. Tony Hernandez)",
+      "release": "One In A Billion (feat. Tony Hernandez) - Single",
       "type": "single",
       "date": "2026-10-05",
-      "art": "covers/one-in-a-billion.jpg",
+      "art": "covers/one-in-a-billion-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/5b/69/8b5b69e7-9953-cb80-30e2-d4b286d15d13/mzaf_7647350425950930303.plus.aac.p.m4a",
       "links": {
@@ -109,10 +109,10 @@
     },
     {
       "title": "The Word Was Neighbor (Ruff Cut)",
-      "release": "The Word Was Neighbor (Ruff Cut)",
+      "release": "The Word Was Neighbor (Ruff Cut) - Single",
       "type": "single",
-      "date": "2026-10-02",
-      "art": "covers/the-word-was-neighbor-ruff-cut.jpg",
+      "date": "2026-09-30",
+      "art": "covers/the-word-was-neighbor-ruff-cut-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/0e/c5/f30ec5bc-7080-e53a-0464-470d76c16a01/mzaf_7294739854223677119.plus.aac.p.m4a",
       "links": {
@@ -123,10 +123,10 @@
     },
     {
       "title": "The Word Was Neighbor (Cabaret Cut)",
-      "release": "The Word Was Neighbor (Cabaret Cut)",
+      "release": "The Word Was Neighbor (Cabaret Cut) - Single",
       "type": "single",
       "date": "2026-09-30",
-      "art": "covers/the-word-was-neighbor-cabaret-cut.jpg",
+      "art": "covers/the-word-was-neighbor-cabaret-cut-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/17/df/4f17dfaa-1a22-ae92-9239-2a5e2ff80cca/mzaf_14854839812850393547.plus.aac.p.m4a",
       "links": {
@@ -137,10 +137,10 @@
     },
     {
       "title": "No Cerveza No Trabajo",
-      "release": "No Cerveza No Trabajo",
+      "release": "No Cerveza No Trabajo - Single",
       "type": "single",
       "date": "2026-09-30",
-      "art": "covers/no-cerveza-no-trabajo.jpg",
+      "art": "covers/no-cerveza-no-trabajo-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/17/6d/ff176df8-8828-153d-7ef9-04a840569e28/mzaf_10278903181913011804.plus.aac.p.m4a",
       "links": {
@@ -151,10 +151,10 @@
     },
     {
       "title": "Motor City Kitties...No More!",
-      "release": "Motor City Kitties...No More!",
+      "release": "Motor City Kitties...No More! - Single",
       "type": "single",
       "date": "2026-09-07",
-      "art": "covers/motor-city-kitties-no-more.jpg",
+      "art": "covers/motor-city-kitties-no-more-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/98/dd/5198ddbc-4e4b-6ce6-900b-98205fc302a2/mzaf_10842719548606189039.plus.aac.p.m4a",
       "links": {
@@ -165,10 +165,10 @@
     },
     {
       "title": "Kylexa",
-      "release": "Kylexa",
+      "release": "Kylexa - Single",
       "type": "single",
       "date": "2026-09-06",
-      "art": "covers/kylexa.jpg",
+      "art": "covers/kylexa-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/15/44/f415444d-ac07-da6b-ffb0-cb9e7083ceaa/mzaf_298563442352663594.plus.aac.p.m4a",
       "links": {
@@ -179,10 +179,10 @@
     },
     {
       "title": "Fighter",
-      "release": "Fighter",
+      "release": "Fighter - Single",
       "type": "single",
       "date": "2026-09-06",
-      "art": "covers/fighter.jpg",
+      "art": "covers/fighter-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/f9/84/12f98401-aca1-8000-9ad5-c7b613ac2569/mzaf_6002782778028390704.plus.aac.p.m4a",
       "links": {
@@ -193,10 +193,10 @@
     },
     {
       "title": "It Be Like That...Sometimes",
-      "release": "It Be Like That...Sometimes",
+      "release": "It Be Like That...Sometimes - Single",
       "type": "single",
       "date": "2026-09-05",
-      "art": "covers/it-be-like-that-sometimes.jpg",
+      "art": "covers/it-be-like-that-sometimes-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/5a/64/125a64fd-58b5-353a-7b7b-5d8b437be4a9/mzaf_186668448110778233.plus.aac.p.m4a",
       "links": {
@@ -207,10 +207,10 @@
     },
     {
       "title": "I Gambled on an Ace",
-      "release": "I Gambled on an Ace",
+      "release": "I Gambled on an Ace - Single",
       "type": "single",
       "date": "2026-08-30",
-      "art": "covers/i-gambled-on-an-ace.jpg",
+      "art": "covers/i-gambled-on-an-ace-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/11/c1/c411c1a7-d90d-3f42-47d2-48dff4b2139f/mzaf_1323742021969336256.plus.aac.p.m4a",
       "links": {
@@ -221,10 +221,10 @@
     },
     {
       "title": "Contra Legem",
-      "release": "Contra Legem",
+      "release": "Contra Legem - Single",
       "type": "single",
       "date": "2026-08-29",
-      "art": "covers/contra-legem.jpg",
+      "art": "covers/contra-legem-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/95/47/d69547f8-cd41-9bf4-85f9-9f7a59b94a6a/mzaf_16964236306824863894.plus.aac.p.m4a",
       "links": {
@@ -416,10 +416,10 @@
     },
     {
       "title": "God is Good, All the Time",
-      "release": "God is Good, All the Time",
+      "release": "God is Good, All the Time - Single",
       "type": "single",
       "date": "2026-08-18",
-      "art": "covers/god-is-good-all-the-time.jpg",
+      "art": "covers/god-is-good-all-the-time-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/d0/5f/b1d05fea-11c1-7e4c-7f06-0626cc43eeb9/mzaf_16061985463211064415.plus.aac.p.m4a",
       "links": {
@@ -430,10 +430,10 @@
     },
     {
       "title": "Palm Tree Dreams",
-      "release": "Palm Tree Dreams",
+      "release": "Palm Tree Dreams - Single",
       "type": "single",
       "date": "2026-08-07",
-      "art": "covers/palm-tree-dreams.jpg",
+      "art": "covers/palm-tree-dreams-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/37/6f/40376f75-bf8e-9cc8-deb5-984e8ee9fffc/mzaf_623026196809869648.plus.aac.p.m4a",
       "links": {
@@ -444,10 +444,10 @@
     },
     {
       "title": "The Tawas Tortoise",
-      "release": "The Tawas Tortoise",
+      "release": "The Tawas Tortoise - Single",
       "type": "single",
       "date": "2026-07-26",
-      "art": "covers/the-tawas-tortoise.jpg",
+      "art": "covers/the-tawas-tortoise-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/ed/26/19ed2662-c01a-324e-3985-dd3171c4fb65/mzaf_7771000037607980047.plus.aac.p.m4a",
       "links": {
@@ -458,10 +458,10 @@
     },
     {
       "title": "I Gave My All (Debut Edit) (feat. Tony Hernandez)",
-      "release": "I Gave My All (Debut Edit) (feat. Tony Hernandez)",
+      "release": "I Gave My All (Debut Edit) (feat. Tony Hernandez) - Single",
       "type": "single",
       "date": "2026-06-30",
-      "art": "covers/i-gave-my-all-debut-edit.jpg",
+      "art": "covers/i-gave-my-all-debut-edit-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/95/06/dc95068c-f6e1-5c62-286f-a351b195c8fa/mzaf_8358697051329954821.plus.aac.p.m4a",
       "links": {
@@ -639,10 +639,10 @@
     },
     {
       "title": "Charmane",
-      "release": "Charmane",
+      "release": "Charmane - Single",
       "type": "single",
       "date": "2026-06-04",
-      "art": "covers/charmane.jpg",
+      "art": "covers/charmane-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/b0/83/6bb0838d-7239-1f94-d60a-42b69cc05417/mzaf_4061121448442368196.plus.aac.p.m4a",
       "links": {
@@ -653,10 +653,10 @@
     },
     {
       "title": "Wasgonnaville (Rock Version)",
-      "release": "Waking Up",
-      "type": "ep",
+      "release": "Waking Up - EP",
+      "type": "album",
       "date": "2026-03-28",
-      "art": "covers/waking-up.jpg",
+      "art": "covers/waking-up-ep.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/c9/f4/8ac9f42f-1654-b142-f6cb-48eb4c22b64b/mzaf_8728148607555281978.plus.aac.p.m4a",
       "links": {
@@ -667,10 +667,10 @@
     },
     {
       "title": "Wasgonnaville (Country Version)",
-      "release": "Waking Up",
-      "type": "ep",
+      "release": "Waking Up - EP",
+      "type": "album",
       "date": "2026-03-28",
-      "art": "covers/waking-up.jpg",
+      "art": "covers/waking-up-ep.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/57/2a/75572a35-5951-bf40-1963-82ae1783a541/mzaf_4228597706207376139.plus.aac.p.m4a",
       "links": {
@@ -681,10 +681,10 @@
     },
     {
       "title": "Thank you, Lord",
-      "release": "Waking Up",
-      "type": "ep",
+      "release": "Waking Up - EP",
+      "type": "album",
       "date": "2026-03-28",
-      "art": "covers/waking-up.jpg",
+      "art": "covers/waking-up-ep.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/c2/ff/05c2ff5b-6670-943d-375d-14e3383320f1/mzaf_17763695580996891404.plus.aac.p.m4a",
       "links": {
@@ -695,10 +695,10 @@
     },
     {
       "title": "It's all about you (Mary)",
-      "release": "Waking Up",
-      "type": "ep",
+      "release": "Waking Up - EP",
+      "type": "album",
       "date": "2026-03-28",
-      "art": "covers/waking-up.jpg",
+      "art": "covers/waking-up-ep.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/85/00/4285006b-f6c8-da2d-730b-95a21ce8beb2/mzaf_8443058994097860121.plus.aac.p.m4a",
       "links": {
@@ -709,10 +709,10 @@
     },
     {
       "title": "As long as it's today",
-      "release": "Waking Up",
-      "type": "ep",
+      "release": "Waking Up - EP",
+      "type": "album",
       "date": "2026-03-28",
-      "art": "covers/waking-up.jpg",
+      "art": "covers/waking-up-ep.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/52/aa/e552aa40-1f3f-8315-c29c-2aa889c37dda/mzaf_2855589444347128790.plus.aac.p.m4a",
       "links": {
@@ -723,10 +723,10 @@
     },
     {
       "title": "As long as it's today (Funkified Version)",
-      "release": "As long as it's today (Funkified Version)",
+      "release": "As long as it's today (Funkified Version) - Single",
       "type": "single",
       "date": "2026-03-27",
-      "art": "covers/as-long-as-its-today-funkified-version.jpg",
+      "art": "covers/as-long-as-its-today-funkified-version-single.jpg",
       "songlink": null,
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/98/ca/8098ca6a-9d67-8368-ffe9-fed5a6eea404/mzaf_3145361008896379709.plus.aac.p.m4a",
       "links": {
