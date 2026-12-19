@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-18T05:36:01Z",
+  "updated": "2026-12-19T00:39:57Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -740,6 +740,12 @@
     {
       "id": "AR1PpwJW3QQ",
       "title": "I Say One Word and My Cane Corso Runs a Lap Around the Tree",
+      "published": "2026-12-18",
+      "kind": "short"
+    },
+    {
+      "id": "63KmwrJNBBM",
+      "title": "December 18, 2026",
       "published": "2026-12-18",
       "kind": "short"
     },
