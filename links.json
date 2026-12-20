@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-19T00:39:57Z",
+  "updated": "2026-12-20T05:17:04Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "Uj0NwmQywgw",
+      "title": "I Showed My Cane Corso One Puddle. He Took It as an Order.",
+      "published": "2026-12-20",
+      "kind": "short"
+    },
     {
       "id": "AR1PpwJW3QQ",
       "title": "I Say One Word and My Cane Corso Runs a Lap Around the Tree",
