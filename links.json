@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-20T05:17:04Z",
+  "updated": "2026-12-21T10:51:14Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "PzYlt6ViW-g",
+      "title": "The River Took My Cane Corso's Beach. Eight Days Later, We Went Back to Look.",
+      "published": "2026-12-21",
+      "kind": "short"
+    },
     {
       "id": "Uj0NwmQywgw",
       "title": "I Showed My Cane Corso One Puddle. He Took It as an Order.",
