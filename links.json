@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-21T10:51:14Z",
+  "updated": "2026-12-22T02:44:59Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "jtmHGoA-VT0",
+      "title": "My Cane Corso Inspects Every Puddle in the Park. Then He Approves One.",
+      "published": "2026-12-22",
+      "kind": "short"
+    },
     {
       "id": "PzYlt6ViW-g",
       "title": "The River Took My Cane Corso's Beach. Eight Days Later, We Went Back to Look.",
