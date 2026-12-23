@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-22T02:44:59Z",
+  "updated": "2026-12-23T10:23:55Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "i6z-DwyD59c",
+      "title": "My Cane Corso Crosses the River Rocks One Stone at a Time. No Shortcuts.",
+      "published": "2026-12-23",
+      "kind": "short"
+    },
     {
       "id": "jtmHGoA-VT0",
       "title": "My Cane Corso Inspects Every Puddle in the Park. Then He Approves One.",
