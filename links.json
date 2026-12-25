@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-24T10:38:55Z",
+  "updated": "2026-12-25T10:46:53Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "TuaOGyR0BFA",
+      "title": "Santa Stopped by the Workshop. My Cane Corso Had a Gift Ready.",
+      "published": "2026-12-25",
+      "kind": "short"
+    },
     {
       "id": "gw3IGv3_LSE",
       "title": "My Cane Corso Is the Babysitter. Here's the Security Footage.",
