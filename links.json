@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-25T10:46:53Z",
+  "updated": "2026-12-28T11:50:30Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "aeT5ZyI81_A",
+      "title": "We Spent Christmas Eve on Our Steepest Trail. So Much to Be Grateful For.",
+      "published": "2026-12-28",
+      "kind": "short"
+    },
     {
       "id": "TuaOGyR0BFA",
       "title": "Santa Stopped by the Workshop. My Cane Corso Had a Gift Ready.",
