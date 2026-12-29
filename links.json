@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-28T11:50:30Z",
+  "updated": "2026-12-29T07:22:08Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "tXo9lR_C1bI",
+      "title": "I Stopped to Look at the Snow on Mount Si. My Cane Corso Stopped to Look at the Dirt.",
+      "published": "2026-12-29",
+      "kind": "short"
+    },
     {
       "id": "aeT5ZyI81_A",
       "title": "We Spent Christmas Eve on Our Steepest Trail. So Much to Be Grateful For.",
