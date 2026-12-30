@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-29T07:22:08Z",
+  "updated": "2026-12-30T06:47:29Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "Lxl7ffhhewE",
+      "title": "We Got Lost on a New Trail. So I Let My Cane Corso Lead.",
+      "published": "2026-12-30",
+      "kind": "short"
+    },
     {
       "id": "tXo9lR_C1bI",
       "title": "I Stopped to Look at the Snow on Mount Si. My Cane Corso Stopped to Look at the Dirt.",
