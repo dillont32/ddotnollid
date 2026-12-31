@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-30T06:47:29Z",
+  "updated": "2026-12-31T06:46:22Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "q45bXtF8zNo",
+      "title": "My Cane Corso Refused to Kiss Me on Camera. Then He Changed His Mind.",
+      "published": "2026-12-31",
+      "kind": "short"
+    },
     {
       "id": "Lxl7ffhhewE",
       "title": "We Got Lost on a New Trail. So I Let My Cane Corso Lead.",
