@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2026-12-31T06:46:22Z",
+  "updated": "2027-01-01T17:35:11Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "hCMKFjtzrjA",
+      "title": "My Cane Corso's 2026, by the Numbers. He Had a Big Year.",
+      "published": "2027-01-01",
+      "kind": "short"
+    },
     {
       "id": "q45bXtF8zNo",
       "title": "My Cane Corso Refused to Kiss Me on Camera. Then He Changed His Mind.",
