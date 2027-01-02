@@ -1,6 +1,6 @@
 {
   "artist": "Ddot Nollid",
-  "updated": "2027-01-01T17:35:11Z",
+  "updated": "2027-01-02T06:43:33Z",
   "artist_links": {
     "amazon": "https://music.amazon.com/artists/B0GV6VX887",
     "apple": "https://music.apple.com/us/artist/ddot-nollid/1888639392",
@@ -737,6 +737,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "yK9sxMKuW3I",
+      "title": "My Cane Corso Didn't Want to Leave This Spot. I Don't Blame Him.",
+      "published": "2027-01-02",
+      "kind": "short"
+    },
     {
       "id": "hCMKFjtzrjA",
       "title": "My Cane Corso's 2026, by the Numbers. He Had a Big Year.",
